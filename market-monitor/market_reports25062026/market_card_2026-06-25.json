@@ -1,0 +1,464 @@
+{
+  "generated": "2026-06-25T00:10:25",
+  "regime": "Risk-on",
+  "regime_avg_score": 0.62,
+  "tier1_coverage": "8 Tier-1 signals scored",
+  "hard_stress_fired": false,
+  "gauge": 31,
+  "gauge_band": "Healthy risk-on",
+  "stress_rate_of_change": "Stable",
+  "stress_flags": [],
+  "rate_pressure": {
+    "score": 0,
+    "signal": "neutral",
+    "detail": "10Y -6bps/month (calm)"
+  },
+  "sector_leadership": {
+    "pattern": "Mixed",
+    "rationale": "no clean offensive/defensive tilt",
+    "gauge_adjustment": 0,
+    "ranked": [
+      {
+        "ticker": "XLI",
+        "label": "Industrials",
+        "type": "cyclical",
+        "pct_1w": 0.8647338319446572,
+        "pct_1m": 5.6093726777108595,
+        "blend": 6.474106509655517
+      },
+      {
+        "ticker": "XLF",
+        "label": "Financials",
+        "type": "cyclical",
+        "pct_1w": -0.526729790096939,
+        "pct_1m": 4.088801560704676,
+        "blend": 3.5620717706077367
+      },
+      {
+        "ticker": "XLV",
+        "label": "Health Care",
+        "type": "defensive",
+        "pct_1w": 0.5264019698837547,
+        "pct_1m": 2.571947937323071,
+        "blend": 3.0983499072068255
+      },
+      {
+        "ticker": "XLU",
+        "label": "Utilities",
+        "type": "defensive",
+        "pct_1w": 1.2639064599483645,
+        "pct_1m": 0.6163653508368339,
+        "blend": 1.8802718107851983
+      },
+      {
+        "ticker": "XLK",
+        "label": "Technology",
+        "type": "offensive",
+        "pct_1w": -0.8849572024864021,
+        "pct_1m": 2.439210705253973,
+        "blend": 1.554253502767571
+      },
+      {
+        "ticker": "XLRE",
+        "label": "Real Estate",
+        "type": "rate",
+        "pct_1w": -0.4433875990038903,
+        "pct_1m": 0.763087640006197,
+        "blend": 0.3197000410023067
+      },
+      {
+        "ticker": "XLB",
+        "label": "Materials",
+        "type": "cyclical",
+        "pct_1w": -2.2344441023654364,
+        "pct_1m": 2.4895630553477845,
+        "blend": 0.2551189529823481
+      },
+      {
+        "ticker": "XLP",
+        "label": "Consumer Staples",
+        "type": "defensive",
+        "pct_1w": -0.441426682420878,
+        "pct_1m": 0.48605240147138384,
+        "blend": 0.04462571905050583
+      },
+      {
+        "ticker": "XLY",
+        "label": "Consumer Discretionary",
+        "type": "offensive",
+        "pct_1w": -1.5474146695860604,
+        "pct_1m": -2.142193488878676,
+        "blend": -3.689608158464736
+      },
+      {
+        "ticker": "XLC",
+        "label": "Communication Services",
+        "type": "offensive",
+        "pct_1w": -4.113735627279764,
+        "pct_1m": -6.721415792247473,
+        "blend": -10.835151419527238
+      },
+      {
+        "ticker": "XLE",
+        "label": "Energy",
+        "type": "commodity",
+        "pct_1w": -3.1268257601721,
+        "pct_1m": -9.852095340233031,
+        "blend": -12.978921100405131
+      }
+    ]
+  },
+  "rows": [
+    {
+      "key": "hy_oas",
+      "tier": 1,
+      "label": "High-yield credit spread (OAS %)",
+      "value": 2.71,
+      "date": "2026-06-23",
+      "week_ago": 2.71,
+      "month_ago": 2.72,
+      "freq": "daily",
+      "score": 1,
+      "signal": "risk-on",
+      "detail": "HY OAS 2.71%"
+    },
+    {
+      "key": "ig_oas",
+      "tier": 2,
+      "label": "Investment-grade spread (OAS %)",
+      "value": 0.74,
+      "date": "2026-06-23",
+      "week_ago": 0.75,
+      "month_ago": 0.74,
+      "freq": "daily",
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "curve_2s10s",
+      "tier": 2,
+      "label": "Yield curve 10Y-2Y (%)",
+      "value": 0.34,
+      "date": "2026-06-23",
+      "week_ago": 0.4,
+      "month_ago": 0.49,
+      "freq": "daily",
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "curve_3m10y",
+      "tier": 2,
+      "label": "Yield curve 10Y-3M (%)",
+      "value": 0.65,
+      "date": "2026-06-23",
+      "week_ago": 0.68,
+      "month_ago": 0.89,
+      "freq": "daily",
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "dgs10",
+      "tier": 1,
+      "label": "10Y Treasury yield (%)",
+      "value": 4.51,
+      "date": "2026-06-22",
+      "week_ago": 4.48,
+      "month_ago": 4.57,
+      "freq": "daily",
+      "score": null,
+      "signal": "(rate trend)",
+      "detail": "see rate pressure flag"
+    },
+    {
+      "key": "mmf_retail",
+      "tier": 2,
+      "label": "Retail money-market assets ($B)",
+      "value": 2275.3,
+      "date": "2026-05-01",
+      "week_ago": 2251.5,
+      "month_ago": 2223.7,
+      "freq": "weekly",
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "jobless",
+      "tier": 3,
+      "label": "Initial jobless claims",
+      "value": 226000.0,
+      "date": "2026-06-13",
+      "week_ago": 230000.0,
+      "month_ago": 212000.0,
+      "freq": "weekly",
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "unrate",
+      "tier": 3,
+      "label": "Unemployment rate (%)",
+      "value": 4.3,
+      "date": "2026-05-01",
+      "week_ago": 4.3,
+      "month_ago": 4.3,
+      "freq": "monthly",
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "sahm",
+      "tier": 3,
+      "label": "Sahm recession indicator",
+      "value": 0.1,
+      "date": "2026-05-01",
+      "week_ago": 0.13,
+      "month_ago": 0.13,
+      "freq": "monthly",
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "vix",
+      "tier": 1,
+      "label": "VIX (fear gauge)",
+      "value": 18.229999542236328,
+      "date": "2026-06-24",
+      "week_ago": 16.40999984741211,
+      "month_ago": 16.59000015258789,
+      "score": 0,
+      "signal": "neutral",
+      "detail": "VIX 18.2"
+    },
+    {
+      "key": "spy",
+      "tier": 1,
+      "label": "S&P 500 (SPY)",
+      "value": 737.9500122070312,
+      "date": "2026-06-24",
+      "week_ago": 748.4019775390625,
+      "month_ago": 743.7239990234375,
+      "score": 0,
+      "signal": "neutral",
+      "detail": "above 200-DMA, falling"
+    },
+    {
+      "key": "hyg",
+      "tier": 1,
+      "label": "High-yield credit ETF",
+      "value": 79.94499969482422,
+      "date": "2026-06-24",
+      "week_ago": 80.02999877929688,
+      "month_ago": 79.50304412841797,
+      "score": 2,
+      "signal": "risk-on",
+      "detail": "above 200-DMA, rising"
+    },
+    {
+      "key": "tlt",
+      "tier": 2,
+      "label": "Long Treasuries (TLT)",
+      "value": 87.45500183105469,
+      "date": "2026-06-24",
+      "week_ago": 86.19000244140625,
+      "month_ago": 84.34822845458984,
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "gold",
+      "tier": 2,
+      "label": "Gold (GLD)",
+      "value": 366.9700012207031,
+      "date": "2026-06-24",
+      "week_ago": 397.6300048828125,
+      "month_ago": 413.82000732421875,
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "btc",
+      "tier": 2,
+      "label": "Bitcoin (risk-ON proxy)",
+      "value": 60333.53125,
+      "date": "2026-06-24",
+      "week_ago": 63540.8359375,
+      "month_ago": 64014.3671875,
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "dxy",
+      "tier": 2,
+      "label": "US dollar index (DXY)",
+      "value": 101.63999938964844,
+      "date": "2026-06-24",
+      "week_ago": 99.54000091552734,
+      "month_ago": 99.31999969482422,
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "usdjpy",
+      "tier": 2,
+      "label": "USD/JPY (carry-trade)",
+      "value": 161.73599243164062,
+      "date": "2026-06-24",
+      "week_ago": 160.41900634765625,
+      "month_ago": 158.95399475097656,
+      "score": null,
+      "signal": "context",
+      "detail": ""
+    },
+    {
+      "key": "rsp_spy",
+      "tier": 1,
+      "label": "Breadth: RSP/SPY (equal vs cap weight)",
+      "value": 0.28580333196925906,
+      "date": "2026-06-24",
+      "week_ago": 0.28240367782330483,
+      "month_ago": 0.2766927661435118,
+      "score": 2,
+      "signal": "risk-on",
+      "detail": "above 50-DMA, rising"
+    },
+    {
+      "key": "smh_spy",
+      "tier": 1,
+      "label": "Semis leadership: SMH/SPY",
+      "value": 0.8418542765052482,
+      "date": "2026-06-24",
+      "week_ago": 0.823087082192869,
+      "month_ago": 0.7749111338090043,
+      "score": 2,
+      "signal": "risk-on",
+      "detail": "above 50-DMA, rising"
+    },
+    {
+      "key": "xly_xlp",
+      "tier": 1,
+      "label": "Risk rotation: XLY/XLP (cyc vs def)",
+      "value": 1.3754209352208733,
+      "date": "2026-06-24",
+      "week_ago": 1.3908720178566876,
+      "month_ago": 1.4123617225671017,
+      "score": -2,
+      "signal": "risk-off",
+      "detail": "below 50-DMA, falling"
+    }
+  ],
+  "sector_rows": [
+    {
+      "ticker": "XLK",
+      "label": "Technology",
+      "type": "offensive",
+      "value": 184.57000732421875,
+      "date": "2026-06-24",
+      "pct_1w": -0.8849572024864021,
+      "pct_1m": 2.439210705253973
+    },
+    {
+      "ticker": "XLY",
+      "label": "Consumer Discretionary",
+      "type": "offensive",
+      "value": 116.3949966430664,
+      "date": "2026-06-24",
+      "pct_1w": -1.5474146695860604,
+      "pct_1m": -2.142193488878676
+    },
+    {
+      "ticker": "XLC",
+      "label": "Communication Services",
+      "type": "offensive",
+      "value": 107.41999816894531,
+      "date": "2026-06-24",
+      "pct_1w": -4.113735627279764,
+      "pct_1m": -6.721415792247473
+    },
+    {
+      "ticker": "XLI",
+      "label": "Industrials",
+      "type": "cyclical",
+      "value": 180.9600067138672,
+      "date": "2026-06-24",
+      "pct_1w": 0.8647338319446572,
+      "pct_1m": 5.6093726777108595
+    },
+    {
+      "ticker": "XLF",
+      "label": "Financials",
+      "type": "cyclical",
+      "value": 53.875,
+      "date": "2026-06-24",
+      "pct_1w": -0.526729790096939,
+      "pct_1m": 4.088801560704676
+    },
+    {
+      "ticker": "XLB",
+      "label": "Materials",
+      "type": "cyclical",
+      "value": 51.349998474121094,
+      "date": "2026-06-24",
+      "pct_1w": -2.2344441023654364,
+      "pct_1m": 2.4895630553477845
+    },
+    {
+      "ticker": "XLE",
+      "label": "Energy",
+      "type": "commodity",
+      "value": 53.244998931884766,
+      "date": "2026-06-24",
+      "pct_1w": -3.1268257601721,
+      "pct_1m": -9.852095340233031
+    },
+    {
+      "ticker": "XLRE",
+      "label": "Real Estate",
+      "type": "rate",
+      "value": 44.5099983215332,
+      "date": "2026-06-24",
+      "pct_1w": -0.4433875990038903,
+      "pct_1m": 0.763087640006197
+    },
+    {
+      "ticker": "XLV",
+      "label": "Health Care",
+      "type": "defensive",
+      "value": 153.07000732421875,
+      "date": "2026-06-24",
+      "pct_1w": 0.5264019698837547,
+      "pct_1m": 2.571947937323071
+    },
+    {
+      "ticker": "XLP",
+      "label": "Consumer Staples",
+      "type": "defensive",
+      "value": 84.625,
+      "date": "2026-06-24",
+      "pct_1w": -0.441426682420878,
+      "pct_1m": 0.48605240147138384
+    },
+    {
+      "ticker": "XLU",
+      "label": "Utilities",
+      "type": "defensive",
+      "value": 45.34000015258789,
+      "date": "2026-06-24",
+      "pct_1w": 1.2639064599483645,
+      "pct_1m": 0.6163653508368339
+    }
+  ],
+  "data_gaps": []
+}

@@ -1,0 +1,4 @@
+.venv/
+init.bak/
+__pycache__/
+*.pyc
